@@ -519,7 +519,7 @@ module.exports = {
 
 ### Accessing Options Passed to a Rule
 
-Some rules require options in order to function correctly. These options appear in configuration (`.eslintrc`, command line interface, or comments). For example:
+Some rules require options in order to function correctly. These options appear in configuration (`eslint.config.*`, command line interface, or comments). For example:
 
 ```json
 {
@@ -593,8 +593,8 @@ Once you have an instance of `SourceCode`, you can use the following methods on 
 - `getFirstTokensBetween(nodeOrToken1, nodeOrToken2, countOptions)`: Returns the first `count` tokens between two nodes or tokens.
 - `getLastTokenBetween(nodeOrToken1, nodeOrToken2, skipOptions)`: Returns the last token between two nodes or tokens.
 - `getLastTokensBetween(nodeOrToken1, nodeOrToken2, countOptions)`: Returns the last `count` tokens between two nodes or tokens.
-- `getTokens(node)`: Returns all tokens for the given node.
-- `getTokensBetween(nodeOrToken1, nodeOrToken2)`: Returns all tokens between two nodes.
+- `getTokens(node, countOptions)`: Returns all tokens for the given node.
+- `getTokensBetween(nodeOrToken1, nodeOrToken2, countOptions)`: Returns all tokens between two nodes.
 - `getTokenByRangeStart(index, rangeOptions)`: Returns the token whose range starts at the given index in the source.
 - `getNodeByRangeIndex(index)`: Returns the deepest node in the AST containing the given source index.
 - `getLocFromIndex(index)`: Returns an object with `line` and `column` properties, corresponding to the location of the given source index. `line` is 1-based and `column` is 0-based.
